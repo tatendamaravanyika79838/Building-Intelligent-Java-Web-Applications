@@ -18,14 +18,16 @@ Contribution distribution: 50% each
 
 Both team members contributed equally to the research, topic development, presentation structure, slide preparation, narration and final review.
 
-The final presentation was uploaded to the shared GitHub repository. The repository’s commit history records the presentation upload.
+The final presentation was prepared collaboratively by both team members. This repository is Tatenda Maravanyika's individual submission of the shared team project, forked from the original team repository maintained by Abigail Likupe. The original commit history has been preserved.
 
 Links
 
-* GitHub repository: https://github.com/Abigail79754/Building-Intelligent-Java-Web-Applications
-* YouTube recording: https://youtu.be/rA93vpC56qA
-* Editable PowerPoint: https://github.com/Abigail79754/Building-Intelligent-Java-Web-Applications/blob/main/Building_Intelligent_Java_Web_Applications.pptx
+* ## Links
 
+* GitHub repository: https://github.com/tatendamaravanyika79838/Building-Intelligent-Java-Web-Applications
+* YouTube recording: https://youtu.be/rA93vpC56qA
+* Editable PowerPoint: https://github.com/tatendamaravanyika79838/Building-Intelligent-Java-Web-Applications/blob/main/Building_Intelligent_Java_Web_Applications.pptx
+  
 Learning objectives
 
 After watching this presentation, viewers should be able to:
